@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Missions | Galaxy Explorer</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family:Arial, sans-serif;
+      background:#050816;
+      color:white;
+      overflow-x:hidden;
+    }
+
+    /* BACKGROUND STARS */
+    body::before{
+      content:"";
+      position:fixed;
+      top:0;
+      left:0;
+      width:100%;
+      height:100%;
+      background:
+        radial-gradient(circle at 20% 30%, white 1px, transparent 1px),
+        radial-gradient(circle at 80% 20%, white 1px, transparent 1px),
+        radial-gradient(circle at 40% 70%, white 1px, transparent 1px),
+        radial-gradient(circle at 70% 80%, white 1px, transparent 1px),
+        radial-gradient(circle at 90% 50%, white 1px, transparent 1px);
+      background-size:250px 250px;
+      opacity:0.3;
+      z-index:-1;
+    }
+
+    /* HEADER */
+    header{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:18px 8%;
+      background:rgba(0,0,0,0.8);
+      position:sticky;
+      top:0;
+      backdrop-filter:blur(10px);
+      z-index:1000;
+      border-bottom:1px solid rgba(102,252,241,0.2);
+    }
+
+    .logo{
+      font-size:28px;
+      font-weight:bold;
+      color:#66fcf1;
+      text-shadow:0 0 10px #66fcf1;
+    }
+
+    nav a{
+      color:white;
+      margin-left:20px;
+      text-decoration:none;
+      transition:0.3s;
+      font-size:15px;
+    }
+
+    nav a:hover{
+      color:#66fcf1;
+    }
+
+    /* TITLE */
+    .section-title{
+      text-align:center;
+      font-size:45px;
+      color:#66fcf1;
+      margin:60px 0 30px;
+      text-shadow:0 0 15px rgba(102,252,241,0.7);
+    }
+
+    /* TIMELINE */
+    .timeline{
+      max-width:1000px;
+      margin:0 auto;
+      padding:20px;
+    }
+
+    .timeline-item{
+      background:rgba(16,23,45,0.9);
+      padding:25px;
+      margin-bottom:25px;
+      border-left:5px solid #66fcf1;
+      border-radius:15px;
+      transition:0.3s;
+      box-shadow:0 0 15px rgba(0,0,0,0.4);
+    }
+
+    .timeline-item:hover{
+      transform:translateX(10px);
+      box-shadow:0 0 25px rgba(102,252,241,0.4);
+    }
+
+    .timeline-item h3{
+      color:#66fcf1;
+      margin-bottom:10px;
+      font-size:24px;
+    }
+
+    .timeline-item p{
+      color:#ccc;
+      line-height:1.7;
+      font-size:16px;
+    }
+
+    /* EXTRA INFO SECTION */
+    .extra-info{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+      gap:25px;
+      max-width:1100px;
+      margin:60px auto;
+      padding:0 20px;
+    }
+
+    .info-card{
+      background:rgba(16,23,45,0.9);
+      padding:25px;
+      border-radius:20px;
+      text-align:center;
+      transition:0.3s;
+      box-shadow:0 0 15px rgba(0,0,0,0.4);
+      border:1px solid rgba(102,252,241,0.15);
+    }
+
+    .info-card:hover{
+      transform:translateY(-10px);
+      box-shadow:0 0 25px rgba(102,252,241,0.4);
+    }
+
+    .info-card h3{
+      color:#66fcf1;
+      margin-bottom:10px;
+      font-size:24px;
+    }
+
+    .info-card p{
+      color:#ccc;
+      line-height:1.7;
+      font-size:15px;
+    }
+
+    /* ROCKET IMAGE */
+    .rocket-container{
+      text-align:center;
+      margin-top:20px;
+    }
+
+    .rocket-img{
+      width:100%;
+      max-width:320px;
+      height:auto;
+      border-radius:20px;
+      box-shadow:0 0 25px rgba(102,252,241,0.7);
+      transition:0.4s;
+      border:2px solid rgba(102,252,241,0.4);
+    }
+
+    .rocket-img:hover{
+      transform:scale(1.05);
+    }
+
+    /* FOOTER */
+    footer{
+      text-align:center;
+      padding:25px;
+      background:black;
+      color:#888;
+      margin-top:60px;
+      border-top:1px solid rgba(102,252,241,0.2);
+    }
+
+    /* MOBILE */
+    @media(max-width:900px){
+
+      header{
+        flex-direction:column;
+        gap:15px;
+      }
+
+      nav{
+        text-align:center;
+      }
+
+      nav a{
+        display:inline-block;
+        margin:8px;
+      }
+
+      .section-title{
+        font-size:35px;
+      }
+
+      .timeline-item h3{
+        font-size:22px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+
+  <div class="logo">🌌 Galaxy Explorer</div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="planets.html">Planets</a>
+    <a href="missions.html">Missions</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="blackholes.html">Black Holes</a>
+    <a href="agencies.html">Agencies</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+</header>
+
+<!-- TITLE -->
+<h2 class="section-title">Historic Space Missions 🚀</h2>
+
+<!-- TIMELINE -->
+<section class="timeline">
+
+  <div class="timeline-item">
+    <h3>Apollo 11 (1969)</h3>
+    <p>
+      First successful human landing on the Moon. Neil Armstrong became the first person to walk on the lunar surface.
+    </p>
+  </div>
+
+  <div class="timeline-item">
+    <h3>Voyager 1 (1977)</h3>
+    <p>
+      The farthest human-made object, now traveling through interstellar space beyond our solar system.
+    </p>
+  </div>
+
+  <div class="timeline-item">
+    <h3>Hubble Telescope (1990)</h3>
+    <p>
+      A space telescope that captured deep-space images and helped scientists understand the universe.
+    </p>
+  </div>
+
+  <div class="timeline-item">
+    <h3>James Webb Telescope (2021)</h3>
+    <p>
+      The most powerful space telescope ever built, capturing galaxies formed billions of years ago.
+    </p>
+  </div>
+
+  <div class="timeline-item">
+    <h3>Curiosity Rover (2012)</h3>
+    <p>
+      A Mars rover exploring the planet’s surface and searching for signs of past life.
+    </p>
+  </div>
+
+</section>
+
+<!-- EXTRA INFO -->
+<h2 class="section-title">Why These Missions Matter 🌌</h2>
+
+<section class="extra-info">
+
+  <div class="info-card">
+    <h3>🚀 Exploration</h3>
+    <p>
+      These missions help humans explore planets, stars, and deep space.
+    </p>
+  </div>
+
+  <div class="info-card">
+    <h3>🛰 Technology</h3>
+    <p>
+      Space missions improve rockets, satellites, and communication systems.
+    </p>
+  </div>
+
+  <div class="info-card">
+    <h3>🌠 Discovery</h3>
+    <p>
+      Scientists discover new planets, galaxies, and cosmic phenomena.
+    </p>
+  </div>
+
+  <div class="info-card">
+
+    <h3>🪐 Future Travel</h3>
+
+    <p>
+      These missions help prepare humans for Mars and deep-space travel.
+    </p>
+
+    <!-- ROCKET IMAGE -->
+    <div class="rocket-container">
+
+      <img 
+        src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?q=80&w=1200&auto=format&fit=crop"
+        alt="Rocket Launch"
+        class="rocket-img"
+      >
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Galaxy Explorer | Explore Beyond The Stars ✨</p>
+</footer>
+
+</body>
+</html>

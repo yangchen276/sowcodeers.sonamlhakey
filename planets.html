@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Planets | Galaxy Explorer</title>
+
+  <!-- GOOGLE FONT -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+
+body{
+  margin:0;
+  background:#050816;
+  font-family:Arial, sans-serif;
+  color:white;
+}
+
+/* TITLE CENTER */
+.section-title{
+  text-align:center;
+  font-size:45px;
+  color:#66fcf1;
+  margin:60px 0 30px;
+}
+
+/* CENTER GRID */
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));
+  gap:30px;
+
+  max-width:1200px;
+  margin:0 auto;   /* THIS CENTERS THE WHOLE SECTION */
+  padding:40px 20px;
+}
+
+/* CARD DESIGN */
+.card{
+  background:#10172d;
+  border-radius:20px;
+  overflow:hidden;
+  text-align:center;
+  box-shadow:0 0 20px rgba(0,0,0,0.5);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+}
+
+/* IMAGE */
+.card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+
+/* CONTENT */
+.card-content{
+  padding:20px;
+}
+
+/* PLANET LIST */
+.planet-info{
+  list-style:none;
+  padding:0;
+  margin-top:10px;
+}
+
+.planet-info li{
+  margin:5px 0;
+  color:#ccc;
+}
+
+</style>
+
+</head>
+
+<body>
+
+  <!-- STARS BACKGROUND -->
+
+  <div class="stars"></div>
+
+  <!-- HEADER -->
+
+  <header>
+
+    <div class="logo">
+      🌌 Galaxy Explorer
+    </div>
+
+    <nav>
+
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="planets.html">Planets</a>
+      <a href="missions.html">Missions</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="blackholes.html">Black Holes</a>
+      <a href="agencies.html">Agencies</a>
+      <a href="contact.html">Contact</a>
+
+    </nav>
+
+  </header>
+
+  <!-- ALL PLANETS SECTION -->
+
+<h2 class="section-title">
+  Solar System Planets 🪐
+</h2>
+
+<section class="cards">
+
+  <!-- MERCURY -->
+
+  <div class="card">
+
+    <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?q=80&w=1200&auto=format&fit=crop"
+         alt="Mercury">
+
+    <div class="card-content">
+
+      <h3>☀️ Mercury</h3>
+
+      <p>
+        The smallest and fastest planet, Mercury is closest to the Sun and has extreme temperatures.
+      </p>
+
+      <ul class="planet-info">
+        <li>Distance: 57.9M KM</li>
+        <li>Moons: 0</li>
+        <li>Type: Rocky</li>
+      </ul>
+
+    </div>
+
+  </div>
+
+  <!-- VENUS -->
+
+  <div class="card">
+
+    <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?q=80&w=1200&auto=format&fit=crop"
+         alt="Venus">
+
+    <div class="card-content">
+
+      <h3>🔥 Venus</h3>
+
+      <p>
+        Venus is the hottest planet due to its thick atmosphere trapping heat.
+      </p>
+
+      <ul class="planet-info">
+        <li>Distance: 108.2M KM</li>
+        <li>Moons: 0</li>
+        <li>Type: Rocky</li>
+      </ul>
+
+    </div>
+
+  </div>
+
+  <!-- EARTH -->
+
+  <div class="card">
+
+    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1200&auto=format&fit=crop"
+         alt="Earth">
+
+    <div class="card-content">
+
+      <h3>🌍 Earth</h3>
+
+      <p>
+        Our home planet and the only known world that supports life.
+      </p>
+
+      <ul class="planet-info">
+        <li>Distance: 149.6M KM</li>
+        <li>Moons: 1</li>
+        <li>Type: Rocky</li>
+      </ul>
+
+    </div>
+
+  </div>
+
+  <!-- MARS -->
+
+  <div class="card">
+
+    <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?q=80&w=1200&auto=format&fit=crop"
+         alt="Mars">
+
+    <div class="card-content">
+
+      <h3>🔴 Mars</h3>
+
+      <p>
+        Known as the Red Planet, Mars is a top candidate for future human exploration.
+      </p>
+
+      <ul class="planet-info">
+        <li>Distance: 228M KM</li>
+        <li>Moons: 2</li>
+        <li>Type: Rocky</li>
+      </ul>
+
+    </div>
+
+  </div>
+
+  <!-- JUPITER -->
+
+  <div class="card">
+
+    <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?q=80&w=1200&auto=format&fit=crop"
+         alt="Jupiter">
+
+    <div class="card-content">
+
+      <h3>⚡ Jupiter</h3>
+
+      <p>
+        The largest planet, Jupiter is a gas giant with a massive storm called the Great Red Spot.
+      </p>
+
+      <ul class="planet-info">
+        <li>Distance: 778M KM</li>
+        <li>Moons: 95+</li>
+        <li>Type: Gas Giant</li>
+      </ul>
+
+    </div>
+
+  </div>
+
+  <!-- SATURN -->
+
+  <div class="card">
+
+    <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?q=80&w=1200&auto=format&fit=crop"
+         alt="Saturn">
+
+    <div class="card-content">
+
+      <h3>🪐 Saturn</h3>
+
+      <p>
+        Famous for its stunning rings made of ice and rock particles.
+      </p>
+
+      <ul class="planet-info">
+        <li>Distance: 1.4B KM</li>
+        <li>Moons: 146</li>
+        <li>Type: Gas Giant</li>
+      </ul>
+
+    </div>
+
+  </div>
+
+  <!-- URANUS -->
+
+  <div class="card">
+
+    <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?q=80&w=1200&auto=format&fit=crop"
+         alt="Uranus">
+
+    <div class="card-content">
+
+      <h3>🧊 Uranus</h3>
+
+      <p>
+        An ice giant that rotates on its side with a cold, blue atmosphere.
+      </p>
+
+      <ul class="planet-info">
+        <li>Distance: 2.9B KM</li>
+        <li>Moons: 27</li>
+        <li>Type: Ice Giant</li>
+      </ul>
+
+    </div>
+
+  </div>
+
+  <!-- NEPTUNE -->
+
+  <div class="card">
+
+    <img src="https://images.unsplash.com/photo-1462332420958-a05d1e002413?q=80&w=1200&auto=format&fit=crop"
+         alt="Neptune">
+
+    <div class="card-content">
+
+      <h3>🌊 Neptune</h3>
+
+      <p>
+        The farthest planet from the Sun, known for extreme winds and deep blue color.
+      </p>
+
+      <ul class="planet-info">
+        <li>Distance: 4.5B KM</li>
+        <li>Moons: 14</li>
+        <li>Type: Ice Giant</li>
+      </ul>
+  </div>
+
+</section>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <h3>Galaxy Explorer 🌌</h3>
+
+    <p>
+      Discover the mysteries of space and astronomy.
+    </p>
+
+    <p>
+      © 2026 Galaxy Explorer
+    </p>
+
+  </footer>
+
+</body>
+
+</html>

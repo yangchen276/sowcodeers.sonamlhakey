@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Space Agencies | Galaxy Explorer</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+
+    body{
+      background:#050816;
+      color:white;
+      font-family:'Poppins', sans-serif;
+      margin:0;
+    }
+
+    /* HEADER */
+
+    header{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:18px 8%;
+      background:rgba(0,0,0,0.8);
+      position:sticky;
+      top:0;
+      z-index:1000;
+      backdrop-filter:blur(10px);
+    }
+
+    .logo{
+      font-size:30px;
+      font-weight:700;
+      color:#66fcf1;
+    }
+
+    nav a{
+      text-decoration:none;
+      color:white;
+      margin-left:25px;
+      transition:0.3s;
+      font-size:16px;
+    }
+
+    nav a:hover{
+      color:#66fcf1;
+    }
+
+    /* HERO */
+
+    .hero{
+      height:60vh;
+
+      background:
+      linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+      url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1800&auto=format&fit=crop');
+
+      background-size:cover;
+      background-position:center;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:20px;
+    }
+
+    .hero h1{
+      font-size:70px;
+      color:#66fcf1;
+      margin-bottom:20px;
+    }
+
+    .hero p{
+      max-width:900px;
+      font-size:22px;
+      color:#ddd;
+      line-height:1.8;
+    }
+
+    /* SECTION TITLE */
+
+    .section-title{
+      text-align:center;
+      font-size:50px;
+      margin-top:80px;
+      margin-bottom:50px;
+      color:#66fcf1;
+    }
+
+    /* AGENCY CARDS */
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:35px;
+      padding:0 8% 100px;
+    }
+
+    .card{
+      background:#10172d;
+      border-radius:25px;
+      overflow:hidden;
+      transition:0.4s;
+      box-shadow:0 0 25px rgba(0,0,0,0.4);
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card img{
+      width:100%;
+      height:250px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:25px;
+    }
+
+    .card-content h3{
+      font-size:30px;
+      color:#66fcf1;
+      margin-bottom:15px;
+    }
+
+    .card-content p{
+      color:#ddd;
+      line-height:1.8;
+      margin-bottom:20px;
+    }
+
+    .agency-info{
+      display:flex;
+      justify-content:space-between;
+      color:#aaa;
+      font-size:14px;
+      margin-top:15px;
+    }
+
+    /* STATS */
+
+    .stats{
+      display:flex;
+      justify-content:center;
+      flex-wrap:wrap;
+      gap:30px;
+      padding:60px 20px;
+      background:#0b1026;
+    }
+
+    .stat-box{
+      background:#10172d;
+      width:220px;
+      padding:35px;
+      text-align:center;
+      border-radius:20px;
+      transition:0.4s;
+    }
+
+    .stat-box:hover{
+      transform:scale(1.05);
+    }
+
+    .stat-box h2{
+      font-size:50px;
+      color:#66fcf1;
+      margin-bottom:10px;
+    }
+
+    .stat-box p{
+      color:#ccc;
+      font-size:18px;
+    }
+
+    /* TIMELINE */
+
+    .timeline{
+      padding:0 10% 100px;
+    }
+
+    .timeline-item{
+      background:#10172d;
+      padding:25px;
+      margin-bottom:25px;
+      border-left:5px solid #66fcf1;
+      border-radius:15px;
+      transition:0.3s;
+    }
+
+    .timeline-item:hover{
+      transform:translateX(10px);
+    }
+
+    .timeline-item h3{
+      color:#66fcf1;
+      margin-bottom:10px;
+    }
+
+    .timeline-item p{
+      color:#ddd;
+      line-height:1.7;
+    }
+
+    /* FOOTER */
+
+    footer{
+      text-align:center;
+      padding:25px;
+      background:black;
+      color:#888;
+      line-height:1.8;
+    }
+
+    /* MOBILE */
+
+    @media(max-width:900px){
+
+      nav{
+        display:none;
+      }
+
+      .hero h1{
+        font-size:45px;
+      }
+
+      .hero p{
+        font-size:18px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+  <div class="logo">🌌 Galaxy Explorer</div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="planets.html">Planets</a>
+    <a href="missions.html">Missions</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="blackholes.html">Black Holes</a>
+    <a href="agencies.html">Agencies</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+  <div>
+
+    <h1>Famous Space Agencies 🚀</h1>
+
+    <p>
+      Learn about the world's leading space organizations that explore
+      planets, launch astronauts, develop powerful rockets,
+      and study the mysteries of the universe.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- AGENCIES -->
+
+<h2 class="section-title">Top Space Agencies</h2>
+
+<section class="cards">
+
+  <!-- NASA -->
+
+  <div class="card">
+
+    <img src="https://images.unsplash.com/photo-1517976487492-576ea6b2936d?q=80&w=1200&auto=format&fit=crop">
+
+    <div class="card-content">
+
+      <h3>NASA</h3>
+
+      <p>
+        NASA is the United States space agency responsible for Moon missions,
+        Mars exploration, space telescopes, and astronaut training.
+      </p>
+
+      <div class="agency-info">
+        <span>Founded: 1958</span>
+        <span>Country: USA</span>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- ESA -->
+
+  <div class="card">
+
+    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1200&auto=format&fit=crop">
+
+    <div class="card-content">
+
+      <h3>ESA</h3>
+
+      <p>
+        The European Space Agency works with multiple countries to study
+        Earth, planets, stars, and deep space technologies.
+      </p>
+
+      <div class="agency-info">
+        <span>Founded: 1975</span>
+        <span>Europe</span>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- SpaceX -->
+
+  <div class="card">
+
+    <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?q=80&w=1200&auto=format&fit=crop">
+
+    <div class="card-content">
+
+      <h3>SpaceX</h3>
+
+      <p>
+        SpaceX develops reusable rockets and advanced spacecraft
+        with the goal of helping humans reach Mars.
+      </p>
+
+      <div class="agency-info">
+        <span>Founded: 2002</span>
+        <span>Private Company</span>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- ISRO -->
+
+  <div class="card">
+
+    <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?q=80&w=1200&auto=format&fit=crop">
+
+    <div class="card-content">
+
+      <h3>ISRO</h3>
+
+      <p>
+        ISRO is India's space agency known for affordable Mars missions,
+        lunar exploration, and satellite technology.
+      </p>
+
+      <div class="agency-info">
+        <span>Founded: 1969</span>
+        <span>India</span>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- CNSA -->
+
+  <div class="card">
+
+    <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?q=80&w=1200&auto=format&fit=crop">
+
+    <div class="card-content">
+
+      <h3>CNSA</h3>
+
+      <p>
+        China's National Space Administration develops satellites,
+        lunar missions, and advanced space station technology.
+      </p>
+
+      <div class="agency-info">
+        <span>Founded: 1993</span>
+        <span>China</span>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- JAXA -->
+
+  <div class="card">
+
+    <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?q=80&w=1200&auto=format&fit=crop">
+
+    <div class="card-content">
+
+      <h3>JAXA</h3>
+
+      <p>
+        Japan's Aerospace Exploration Agency studies asteroids,
+        advanced robotics, and future deep-space technologies.
+      </p>
+
+      <div class="agency-info">
+        <span>Founded: 2003</span>
+        <span>Japan</span>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- STATS -->
+
+<h2 class="section-title">Space Statistics 🌌</h2>
+
+<section class="stats">
+
+  <div class="stat-box">
+    <h2>70+</h2>
+    <p>Space Agencies Worldwide</p>
+  </div>
+
+  <div class="stat-box">
+    <h2>1957</h2>
+    <p>First Satellite Launch</p>
+  </div>
+
+  <div class="stat-box">
+    <h2>12</h2>
+    <p>Humans Walked On Moon</p>
+  </div>
+
+  <div class="stat-box">
+    <h2>400KM</h2>
+    <p>ISS Orbit Height</p>
+  </div>
+
+</section>
+
+<!-- TIMELINE -->
+
+<h2 class="section-title">Important Space Events 🛰️</h2>
+
+<section class="timeline">
+
+  <div class="timeline-item">
+
+    <h3>1957 - Sputnik 1</h3>
+
+    <p>
+      The Soviet Union launched the first artificial satellite into space.
+    </p>
+
+  </div>
+
+  <div class="timeline-item">
+
+    <h3>1969 - Apollo 11</h3>
+
+    <p>
+      NASA successfully landed humans on the Moon for the first time.
+    </p>
+
+  </div>
+
+  <div class="timeline-item">
+
+    <h3>1998 - International Space Station</h3>
+
+    <p>
+      Multiple countries collaborated to build the ISS in orbit.
+    </p>
+
+  </div>
+
+  <div class="timeline-item">
+
+    <h3>2021 - James Webb Telescope</h3>
+
+    <p>
+      The telescope began observing distant galaxies and stars.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <p>© 2026 Galaxy Explorer</p>
+
+  <p>
+    Designed using HTML, CSS & JavaScript
+  </p>
+
+</footer>
+
+</body>
+</html>

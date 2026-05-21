@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>About | Galaxy Explorer</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+
+    body{
+      margin:0;
+      background:#050816;
+      color:white;
+      font-family:'Poppins', sans-serif;
+      overflow-x:hidden;
+    }
+
+    /* HEADER */
+
+    header{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:18px 8%;
+      background:rgba(0,0,0,0.8);
+      position:sticky;
+      top:0;
+      z-index:1000;
+      backdrop-filter:blur(10px);
+    }
+
+    .logo{
+      font-size:30px;
+      font-weight:700;
+      color:#66fcf1;
+    }
+
+    nav a{
+      text-decoration:none;
+      color:white;
+      margin-left:25px;
+      transition:0.3s;
+      font-size:16px;
+    }
+
+    nav a:hover{
+      color:#66fcf1;
+    }
+
+    /* HERO SECTION */
+
+    .hero{
+      height:60vh;
+
+      background:
+      linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+      url('https://images.unsplash.com/photo-1462331940025-496dfbfc7564?q=80&w=1800&auto=format&fit=crop');
+
+      background-size:cover;
+      background-position:center;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:20px;
+    }
+
+    .hero-content h1{
+      font-size:75px;
+      color:#66fcf1;
+      margin-bottom:20px;
+    }
+
+    .hero-content p{
+      max-width:850px;
+      font-size:22px;
+      line-height:1.8;
+      color:#ddd;
+    }
+
+    /* SECTION TITLES */
+
+    .section-title{
+      text-align:center;
+      font-size:50px;
+      color:#66fcf1;
+      margin-top:90px;
+      margin-bottom:50px;
+    }
+
+    /* ABOUT CONTENT */
+
+    .about-container{
+      padding:0 10% 100px;
+    }
+
+    .about-box{
+      background:#10172d;
+      padding:40px;
+      border-radius:25px;
+      margin-bottom:40px;
+      box-shadow:0 0 25px rgba(0,0,0,0.4);
+      transition:0.4s;
+    }
+
+    .about-box:hover{
+      transform:translateY(-8px);
+    }
+
+    .about-box h3{
+      color:#66fcf1;
+      font-size:32px;
+      margin-bottom:20px;
+    }
+
+    .about-box p{
+      color:#ddd;
+      line-height:1.9;
+      font-size:18px;
+    }
+
+    /* FEATURES */
+
+    .features{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:30px;
+      padding:0 10% 100px;
+    }
+
+    .feature-card{
+      background:#10172d;
+      padding:35px;
+      border-radius:20px;
+      text-align:center;
+      transition:0.4s;
+    }
+
+    .feature-card:hover{
+      transform:translateY(-10px);
+    }
+
+    .feature-card h3{
+      color:#66fcf1;
+      margin-top:20px;
+      margin-bottom:15px;
+      font-size:28px;
+    }
+
+    .feature-card p{
+      color:#ccc;
+      line-height:1.8;
+    }
+
+    .feature-icon{
+      font-size:55px;
+    }
+
+    /* TIMELINE */
+
+    .timeline{
+      padding:0 10% 100px;
+    }
+
+    .timeline-item{
+      background:#10172d;
+      padding:25px;
+      margin-bottom:25px;
+      border-left:5px solid #66fcf1;
+      border-radius:15px;
+      transition:0.3s;
+    }
+
+    .timeline-item:hover{
+      transform:translateX(10px);
+    }
+
+    .timeline-item h3{
+      color:#66fcf1;
+      margin-bottom:10px;
+    }
+
+    .timeline-item p{
+      color:#ddd;
+      line-height:1.8;
+    }
+
+    /* STATS */
+
+    .stats{
+      display:flex;
+      justify-content:center;
+      flex-wrap:wrap;
+      gap:30px;
+      padding:60px 20px 100px;
+    }
+
+    .stat-box{
+      background:#10172d;
+      width:220px;
+      padding:35px;
+      border-radius:20px;
+      text-align:center;
+      transition:0.4s;
+    }
+
+    .stat-box:hover{
+      transform:scale(1.05);
+    }
+
+    .stat-box h2{
+      color:#66fcf1;
+      font-size:50px;
+      margin-bottom:10px;
+    }
+
+    .stat-box p{
+      color:#ccc;
+      font-size:18px;
+    }
+
+    /* QUOTE */
+
+    .quote-section{
+      background:#0b1026;
+      padding:90px 20px;
+      text-align:center;
+    }
+
+    .quote-section p{
+      max-width:900px;
+      margin:auto;
+      color:#ddd;
+      font-size:28px;
+      line-height:1.8;
+      font-style:italic;
+    }
+
+    .quote-section span{
+      display:block;
+      margin-top:25px;
+      color:#66fcf1;
+      font-size:22px;
+    }
+
+    /* SPACE FACTS */
+
+    .space-facts{
+      padding:80px 20px;
+      text-align:center;
+      background:#10172d;
+    }
+
+    .space-facts h2{
+      font-size:42px;
+      color:#66fcf1;
+      margin-bottom:20px;
+    }
+
+    .fact-text{
+      font-size:22px;
+      color:#ddd;
+      max-width:800px;
+      margin:auto;
+      line-height:1.8;
+      margin-bottom:30px;
+    }
+
+    .space-facts button{
+      padding:14px 30px;
+      border:none;
+      border-radius:12px;
+      background:#66fcf1;
+      color:#050816;
+      font-size:18px;
+      font-weight:bold;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .space-facts button:hover{
+      transform:scale(1.05);
+      background:white;
+    }
+
+    /* FOOTER */
+
+    footer{
+      text-align:center;
+      padding:25px;
+      background:black;
+      color:#888;
+      line-height:1.8;
+    }
+
+    /* MOBILE */
+
+    @media(max-width:900px){
+
+      nav{
+        display:none;
+      }
+
+      .hero-content h1{
+        font-size:50px;
+      }
+
+      .hero-content p{
+        font-size:18px;
+      }
+
+      .section-title{
+        font-size:38px;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+  <div class="logo">🌌 Galaxy Explorer</div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="planets.html">Planets</a>
+    <a href="missions.html">Missions</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="blackholes.html">Black Holes</a>
+    <a href="agencies.html">Agencies</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+  <div class="hero-content">
+
+    <h1>About Galaxy Explorer 🌌</h1>
+
+    <p>
+      Galaxy Explorer is a modern astronomy website created to inspire
+      students and space lovers to learn more about the universe,
+      planets, stars, galaxies, and space exploration.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- ABOUT SECTION -->
+
+<h2 class="section-title">Our Mission 🚀</h2>
+
+<section class="about-container">
+
+  <div class="about-box">
+
+    <h3>Educational Purpose</h3>
+
+    <p>
+      This website was developed as a school project to combine
+      creativity, astronomy knowledge, and web development skills.
+      It helps students learn about space through interactive layouts,
+      beautiful images, and engaging content.
+    </p>
+
+  </div>
+
+  <div class="about-box">
+
+    <h3>Modern Web Design</h3>
+
+    <p>
+      Galaxy Explorer uses HTML, CSS, and JavaScript to create
+      smooth animations, responsive layouts, interactive sections,
+      and modern futuristic visuals inspired by outer space.
+    </p>
+
+  </div>
+
+  <div class="about-box">
+
+    <h3>Future Goals</h3>
+
+    <p>
+      Future versions of this project may include NASA APIs,
+      live space news, quizzes, dark/light themes,
+      educational games, and 3D planet animations.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- FEATURES -->
+
+<h2 class="section-title">Website Features ✨</h2>
+
+<section class="features">
+
+  <div class="feature-card">
+
+    <div class="feature-icon">🪐</div>
+
+    <h3>Planet Explorer</h3>
+
+    <p>
+      Learn about planets, moons, and the solar system through
+      interactive content and space imagery.
+    </p>
+
+  </div>
+
+  <div class="feature-card">
+
+    <div class="feature-icon">🚀</div>
+
+    <h3>Space Missions</h3>
+
+    <p>
+      Discover famous missions such as Apollo 11,
+      Voyager 1, and the James Webb Telescope.
+    </p>
+
+  </div>
+
+  <div class="feature-card">
+
+    <div class="feature-icon">🌌</div>
+
+    <h3>Galaxy Gallery</h3>
+
+    <p>
+      Explore high-quality space photography and
+      cosmic scenes from across the universe.
+    </p>
+
+  </div>
+
+  <div class="feature-card">
+
+    <div class="feature-icon">🛰️</div>
+
+    <h3>Space Agencies</h3>
+
+    <p>
+      Learn about NASA, ESA, ISRO, SpaceX,
+      and other important space organizations.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- PROJECT TIMELINE -->
+
+<h2 class="section-title">Project Development 📅</h2>
+
+<section class="timeline">
+
+  <div class="timeline-item">
+
+    <h3>Planning Stage</h3>
+
+    <p>
+      The website idea and layout were planned using astronomy themes
+      and futuristic space-inspired colors.
+    </p>
+
+  </div>
+
+  <div class="timeline-item">
+
+    <h3>Design & Coding</h3>
+
+    <p>
+      HTML and CSS were used to create responsive pages,
+      animations, cards, galleries, and navigation systems.
+    </p>
+
+  </div>
+
+  <div class="timeline-item">
+
+    <h3>Interactive Features</h3>
+
+    <p>
+      JavaScript was added to create alerts,
+      animations, clocks, and interactive buttons.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- STATS -->
+
+<h2 class="section-title">Project Statistics 📊</h2>
+
+<section class="stats">
+
+  <div class="stat-box">
+    <h2>8+</h2>
+    <p>Website Pages</p>
+  </div>
+
+  <div class="stat-box">
+    <h2>100+</h2>
+    <p>Lines Of CSS</p>
+  </div>
+
+  <div class="stat-box">
+    <h2>20+</h2>
+    <p>Space Images</p>
+  </div>
+
+  <div class="stat-box">
+    <h2>2026</h2>
+    <p>Project Year</p>
+  </div>
+
+</section>
+
+<!-- QUOTE -->
+
+<section class="quote-section">
+
+  <p>
+    “Somewhere, something incredible is waiting to be known.”
+  </p>
+
+  <span>— Carl Sagan</span>
+
+</section>
+
+<!-- FUN SPACE FACT SECTION -->
+
+<section class="space-facts">
+
+  <h2>🌌 Random Space Facts</h2>
+
+  <p class="fact-text" id="fact">
+    Click the button to discover a cool fact about space!
+  </p>
+
+  <button onclick="newFact()">🚀 Show Fact!</button>
+
+</section>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+  const facts = [
+    "A day on Venus is longer than a year on Venus.",
+    "Neutron stars can spin 600 times per second.",
+    "There are more stars in the universe than grains of sand on Earth.",
+    "The Sun makes up 99.86% of the solar system’s mass.",
+    "One million Earths could fit inside the Sun."
+  ];
+
+  function newFact() {
+    const random = Math.floor(Math.random() * facts.length);
+    document.getElementById("fact").innerText = facts[random];
+  }
+
+</script>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <p>© 2026 Galaxy Explorer</p>
+
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,145 @@
+<section class="contact">
+  <div class="stars"></div>
+
+  <h2>📡 Contact Mission Control</h2>
+  <p>Have questions about space? Send us a message!</p>
+
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Type your message..." required></textarea>
+
+    <button type="submit">🚀 Send Message</button>
+  </form>
+
+  <!-- THANK YOU IMAGE -->
+  <div class="thank-you">
+    <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?q=80&w=1200&auto=format&fit=crop"
+         alt="Space Thank You">
+    <h3>✨ Thank You For Visiting Galaxy Explorer ✨</h3>
+  </div>
+</section>
+
+<style>
+/* FULL SPACE BACKGROUND */
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:
+    radial-gradient(circle at top, rgba(80,120,255,0.3), transparent 40%),
+    radial-gradient(circle at bottom, rgba(180,0,255,0.2), transparent 40%),
+    linear-gradient(135deg, #02030d, #081120, #140b2d);
+  min-height:100vh;
+}
+
+/* CONTACT SECTION */
+.contact{
+  position: relative;
+  padding: 100px 20px;
+  text-align: center;
+  color: white;
+  overflow: hidden;
+}
+
+/* STARS */
+.stars{
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background-image:
+    radial-gradient(white 1px, transparent 1px),
+    radial-gradient(white 2px, transparent 2px),
+    radial-gradient(white 1px, transparent 1px);
+
+  background-size: 120px 120px, 200px 200px, 300px 300px;
+  background-position: 0 0, 50px 80px, 100px 150px;
+  opacity:0.5;
+  animation: moveStars 60s linear infinite;
+}
+
+@keyframes moveStars{
+  from{
+    transform: translateY(0);
+  }
+  to{
+    transform: translateY(-200px);
+  }
+}
+
+.contact h2,
+.contact p,
+.contact form,
+.thank-you{
+  position: relative;
+  z-index: 2;
+}
+
+/* FORM */
+.contact form{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+  max-width:500px;
+  margin:40px auto;
+}
+
+.contact input,
+.contact textarea{
+  padding:15px;
+  border:none;
+  border-radius:15px;
+  background:rgba(255,255,255,0.1);
+  color:white;
+  backdrop-filter: blur(8px);
+  outline:none;
+  font-size:16px;
+}
+
+.contact input::placeholder,
+.contact textarea::placeholder{
+  color:#ddd;
+}
+
+.contact textarea{
+  min-height:120px;
+  resize:none;
+}
+
+/* BUTTON */
+.contact button{
+  padding:15px;
+  border:none;
+  border-radius:15px;
+  background:linear-gradient(45deg,#6a5cff,#9b5cff);
+  color:white;
+  font-size:17px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.contact button:hover{
+  transform:scale(1.05);
+  box-shadow:0 0 25px #7d6bff;
+}
+
+/* THANK YOU IMAGE */
+.thank-you{
+  margin-top:60px;
+}
+
+.thank-you img{
+  width:90%;
+  max-width:700px;
+  border-radius:25px;
+  box-shadow:0 0 30px rgba(120,120,255,0.5);
+}
+
+.thank-you h3{
+  margin-top:20px;
+  font-size:28px;
+  color:#d8d8ff;
+  text-shadow:0 0 15px #8b7dff;
+}
+</style>

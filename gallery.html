@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Galaxy Explorer</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family:Arial, sans-serif;
+      background:#050816;
+      color:white;
+      overflow-x:hidden;
+    }
+
+    /* STAR BACKGROUND */
+    body::before{
+      content:"";
+      position:fixed;
+      top:0;
+      left:0;
+      width:100%;
+      height:100%;
+      background:
+        radial-gradient(circle at 20% 30%, white 1px, transparent 1px),
+        radial-gradient(circle at 80% 20%, white 1px, transparent 1px),
+        radial-gradient(circle at 40% 70%, white 1px, transparent 1px),
+        radial-gradient(circle at 70% 80%, white 1px, transparent 1px),
+        radial-gradient(circle at 90% 50%, white 1px, transparent 1px);
+      background-size:250px 250px;
+      opacity:0.25;
+      z-index:-1;
+    }
+
+    /* HEADER */
+    header{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:18px 8%;
+      background:rgba(0,0,0,0.85);
+      position:sticky;
+      top:0;
+      z-index:1000;
+      backdrop-filter:blur(10px);
+      border-bottom:1px solid rgba(102,252,241,0.2);
+    }
+
+    .logo{
+      color:#66fcf1;
+      font-size:28px;
+      font-weight:bold;
+      text-shadow:0 0 10px #66fcf1;
+    }
+
+    nav a{
+      color:white;
+      margin-left:18px;
+      text-decoration:none;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#66fcf1;
+    }
+
+    /* TITLE */
+    .section-title{
+      text-align:center;
+      font-size:55px;
+      color:#66fcf1;
+      margin:60px 0 20px;
+      text-shadow:0 0 15px rgba(102,252,241,0.7);
+    }
+
+    .subtitle{
+      text-align:center;
+      color:#bbb;
+      margin-bottom:40px;
+      font-size:18px;
+    }
+
+    /* GALLERY */
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(320px, 1fr));
+      gap:22px;
+      padding:20px;
+      max-width:1400px;
+      margin:auto;
+    }
+
+    .gallery img{
+      width:100%;
+      height:320px;
+      object-fit:cover;
+      border-radius:20px;
+      transition:0.4s;
+      border:2px solid rgba(102,252,241,0.15);
+      box-shadow:0 0 15px rgba(0,0,0,0.5);
+    }
+
+    .gallery img:hover{
+      transform:scale(1.05);
+      filter:brightness(1.2);
+      box-shadow:0 0 25px rgba(102,252,241,0.5);
+    }
+
+    /* FOOTER */
+    footer{
+      text-align:center;
+      padding:25px;
+      background:black;
+      color:#888;
+      margin-top:60px;
+      border-top:1px solid rgba(102,252,241,0.2);
+    }
+
+    /* MOBILE */
+    @media(max-width:900px){
+
+      header{
+        flex-direction:column;
+        gap:15px;
+      }
+
+      nav{
+        text-align:center;
+      }
+
+      nav a{
+        display:inline-block;
+        margin:8px;
+      }
+
+      .section-title{
+        font-size:40px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+
+  <div class="logo">🌌 Galaxy Explorer</div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="planets.html">Planets</a>
+    <a href="missions.html">Missions</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="blackholes.html">Black Holes</a>
+    <a href="agencies.html">Agencies</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+</header>
+
+<!-- TITLE -->
+<h2 class="section-title">Space Gallery 🌌</h2>
+
+<p class="subtitle">
+  Explore breathtaking images of galaxies, planets, rockets, and deep space.
+</p>
+
+<!-- GALLERY -->
+<section class="gallery">
+
+  <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?q=80&w=1200&auto=format&fit=crop" alt="Rocket">
+  
+  <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?q=80&w=1200&auto=format&fit=crop" alt="Galaxy">
+
+  <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1200&auto=format&fit=crop" alt="Earth">
+
+  <img src="https://images.unsplash.com/photo-1462331321792-cc44368b8894?q=80&w=1200&auto=format&fit=crop" alt="Nebula">
+
+  <img src="https://images.unsplash.com/photo-1447433819943-74a20887a81e?q=80&w=1200&auto=format&fit=crop" alt="Stars">
+
+  <img src="https://images.unsplash.com/photo-1457369804613-52c61a468e7d?q=80&w=1200&auto=format&fit=crop" alt="Planet">
+
+  <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?q=80&w=1200&auto=format&fit=crop" alt="Milky Way">
+
+  <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?q=80&w=1200&auto=format&fit=crop" alt="Astronaut">
+
+  <img src="https://images.unsplash.com/photo-1462332420958-a05d1e002413?q=80&w=1200&auto=format&fit=crop" alt="Moon">
+
+  <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?q=80&w=1200&auto=format&fit=crop" alt="Spacecraft">
+
+  <img src="https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?q=80&w=1200&auto=format&fit=crop" alt="Universe">
+
+  <!-- NEW IMAGES -->
+
+
+  <img src="https://images.unsplash.com/photo-1465101162946-4377e57745c3?q=80&w=1200&auto=format&fit=crop" alt="Deep Space">
+
+  <img src="https://images.unsplash.com/photo-1516849841032-87cbac4d88f7?q=80&w=1200&auto=format&fit=crop" alt="Rocket Launch">
+
+  <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop" alt="Planet Surface">
+
+  <img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?q=80&w=1200&auto=format&fit=crop" alt="Stars">
+
+  <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=1200&auto=format&fit=crop" alt="Astronomy">
+  <!-- IMAGE 1 -->
+<div class="gallery-card" style="margin:10px;">
+  <img src="https://images.unsplash.com/photo-1446776709462-d6b525c57bd3?auto=format&fit=crop&w=1200&q=80" alt="Galaxy">
+</div>
+
+</style>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Galaxy Explorer | Explore Beyond The Stars ✨</p>
+</footer>
+
+</body>
+</html>

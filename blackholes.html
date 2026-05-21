@@ -1,0 +1,181 @@
+<!-- BLACK HOLES SECTION -->
+<section class="blackhole-section">
+
+  <h2 class="section-title">Black Holes & Cosmic Mysteries</h2>
+
+  <p class="section-subtitle">
+    Explore the darkest and most powerful objects in the universe.
+  </p>
+
+  <!-- MAIN CARDS -->
+  <section class="cards">
+
+    <!-- CARD 1 -->
+    <a href="https://science.nasa.gov/universe/black-holes/" target="_blank" class="card-link">
+      <div class="card">
+
+        <img 
+          src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?q=80&w=1200&auto=format&fit=crop"
+          alt="Black Hole">
+
+        <div class="card-content">
+          <h3>What Is A Black Hole?</h3>
+
+          <p>
+            A black hole is a region in space where gravity becomes so powerful
+            that nothing can escape — not even light itself.
+          </p>
+
+          <button>Learn More</button>
+        </div>
+
+      </div>
+    </a>
+
+    <!-- CARD 2 -->
+    <a href="https://www.esa.int/Science_Exploration/Space_Science/Black_holes" target="_blank" class="card-link">
+      <div class="card">
+
+        <img 
+          src="https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?q=80&w=1200&auto=format&fit=crop"
+          alt="Galaxy Black Hole">
+
+        <div class="card-content">
+          <h3>Supermassive Giants</h3>
+
+          <p>
+            These gigantic black holes exist at the center of galaxies and can
+            contain billions of times the mass of our Sun.
+          </p>
+
+          <button>Explore</button>
+        </div>
+
+      </div>
+    </a>
+
+    <!-- CARD 3 -->
+    <a href="https://eventhorizontelescope.org/" target="_blank" class="card-link">
+      <div class="card">
+
+        <img 
+          src="https://images.unsplash.com/photo-1447433819943-74a20887a81e?q=80&w=1200&auto=format&fit=crop"
+          alt="Deep Space">
+
+        <div class="card-content">
+          <h3>Space Mystery</h3>
+
+          <p>
+            Scientists continue studying black holes to understand how they form
+            and what truly exists beyond the event horizon.
+          </p>
+
+          <button>Discover</button>
+        </div>
+
+      </div>
+    </a>
+
+  </section>
+
+</section>
+
+<style>
+
+/* BLACK HOLE SECTION */
+.blackhole-section{
+  padding:80px 8%;
+  text-align:center;
+
+  /* BACKGROUND */
+  background:
+    linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)),
+    url('https://images.unsplash.com/photo-1462331940025-496dfbfc7564?q=80&w=1600&auto=format&fit=crop');
+
+  background-size:cover;
+  background-position:center;
+  background-attachment:fixed;
+
+  color:white;
+}
+
+/* TITLES */
+.section-title{
+  font-size:3rem;
+  margin-bottom:10px;
+}
+
+.section-subtitle{
+  font-size:1.1rem;
+  color:#d0d7ff;
+  margin-bottom:50px;
+}
+
+/* CARDS */
+.cards{
+  display:flex;
+  gap:30px;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.card-link{
+  text-decoration:none;
+}
+
+.card{
+  width:320px;
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(10px);
+  border:1px solid rgba(255,255,255,0.15);
+  border-radius:20px;
+  overflow:hidden;
+  transition:0.4s;
+  box-shadow:0 0 25px rgba(0,0,0,0.4);
+}
+
+.card:hover{
+  transform:translateY(-10px) scale(1.03);
+  box-shadow:0 0 40px rgba(108,99,255,0.6);
+}
+
+.card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+}
+
+.card-content{
+  padding:25px;
+}
+
+.card-content h3{
+  margin-bottom:15px;
+  font-size:1.5rem;
+  color:#ffffff;
+}
+
+.card-content p{
+  color:#d8d8d8;
+  line-height:1.6;
+  margin-bottom:20px;
+}
+
+/* BUTTON */
+.card-content button{
+  padding:12px 24px;
+  border:none;
+  border-radius:30px;
+  background:linear-gradient(45deg,#6c63ff,#00c3ff);
+  color:white;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.card-content button:hover{
+  transform:scale(1.08);
+  box-shadow:0 0 20px #00c3ff;
+}
+
+</style>
